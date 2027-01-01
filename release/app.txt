@@ -1,0 +1,10 @@
+id = SimpleReader
+name = 심플리더
+name_en = Simple Reader
+repo = chokr0078/simple-reader
+date = 2027-01-01
+built = SimpleReader.exe
+file = SimpleReader.exe
+file = LICENSE.txt
+file = THIRD-PARTY.txt
+file = README.txt 읽어 주세요.md

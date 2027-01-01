@@ -1,0 +1,1 @@
+fn main() { let p = std::env::args().nth(1).unwrap(); let b = simple_reader::text::open(std::path::Path::new(&p)).unwrap(); println!("줄 {}", b.raw.lines().filter(|l| !l.trim().is_empty()).count()); for p in simple_reader::clean::clean(&b.raw).iter().take(40) { println!("[{:?} {}] {}", p.kind, p.gap, p.text) } }
